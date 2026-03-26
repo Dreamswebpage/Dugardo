@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cyber Signature Scanner</title>
+    <meta name="description" content="Scan cyber signature artwork to decode and play the paired audio from any public device.">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script defer src="/signal-marker.js"></script>
+    <script defer src="/scanner.js"></script>
+  </head>
+  <body>
+    <div class="noise"></div>
+    <div class="scanline"></div>
+    <div class="cursor cursor-dot"></div>
+    <div class="cursor cursor-ring"></div>
+
+    <main class="app-shell">
+      <section class="hero panel">
+        <div class="hero-copy">
+          <p class="eyebrow">Custom Scanner | Cyber Signature Reader</p>
+          <h1>Artwork ko scan karo aur paired audio trigger karo.</h1>
+          <p class="lead">
+            Image upload ya live camera capture se embedded cyber signature decode karke original audio play kiya jayega.
+          </p>
+        </div>
+        <div class="hero-globe">
+          <div class="orb"></div>
+          <div class="orb-grid"></div>
+          <div class="orb-core"></div>
+        </div>
+      </section>
+
+      <section class="scanner-layout">
+        <article class="panel scanner-stage">
+          <div class="section-head">
+            <p class="eyebrow">Input</p>
+            <h2>Scan Source</h2>
+          </div>
+
+          <div class="scanner-grid">
+            <label class="file-drop" for="scanUpload">
+              <input id="scanUpload" type="file" accept="image/*">
+              <span>Upload Artwork Image</span>
+              <small>Original PNG ya clean phone photo best rahegi</small>
+            </label>
+
+            <div class="action-row">
+              <button id="startCameraButton" class="primary">Start Camera</button>
+              <button id="captureButton" class="ghost" disabled>Capture</button>
+              <button id="stopCameraButton" class="ghost" disabled>Stop</button>
+            </div>
+
+            <div class="video-shell">
+              <video id="scannerVideo" playsinline autoplay muted></video>
+            </div>
+
+            <p class="microcopy">
+              Best result ke liye image ko frame me square aur seedha rakho. Scanner page se hi decode best chalega.
+            </p>
+          </div>
+        </article>
+
+        <article class="panel scanner-result">
+          <div class="section-head">
+            <p class="eyebrow">Output</p>
+            <h2>Decoded Audio</h2>
+          </div>
+
+          <div class="scanner-grid">
+            <div class="scan-preview">
+              <canvas id="scannerCanvas" width="1024" height="1024"></canvas>
+            </div>
+
+            <div id="scannerStatus" class="scanner-status">
+              Image ya camera capture ka wait ho raha hai.
+            </div>
+
+            <div class="result-card">
+              <span class="scanner-badge">Decoded Project</span>
+              <div id="decodedId" class="result-id">--</div>
+              <div id="decodedTitle" class="microcopy">Abhi tak koi artwork decode nahi hui.</div>
+              <audio id="decodedAudio" controls preload="metadata"></audio>
+              <div class="action-row">
+                <button id="playDecodedButton" class="primary" disabled>Play Audio</button>
+                <a id="openDecodedPlayer" class="ghost link-button disabled" href="#" target="_blank" rel="noreferrer">Open Full Player</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

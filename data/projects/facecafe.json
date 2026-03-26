@@ -1,0 +1,14 @@
+{
+  "id": "facecafe",
+  "createdAt": "2026-03-25T23:43:10.895Z",
+  "title": "Public Test",
+  "prompt": "cyber raven tattoo",
+  "transcript": "cyber raven tattoo",
+  "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQIW2P8z8DwHwAFgwJ/l5VfWQAAAABJRU5ErkJggg==",
+  "audioDataUrl": "data:audio/webm;base64,GkXfo0AgQoaBAULygQFC8oEAIhYSQEFnQWZmZmZm",
+  "audioName": "public.webm",
+  "audioType": "audio/webm",
+  "baseUrl": "https://demo.example.com",
+  "shareUrl": "https://demo.example.com/player/facecafe",
+  "scanUrl": "https://demo.example.com/scanner"
+}

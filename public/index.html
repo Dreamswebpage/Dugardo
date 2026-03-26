@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cyber Audio Tattoo Lab</title>
+    <meta name="description" content="Convert audio into cyber-style tattoo or image art and pair it with hidden scan-triggered audio playback.">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script defer src="/signal-marker.js"></script>
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <div class="noise"></div>
+    <div class="scanline"></div>
+    <div class="cursor cursor-dot"></div>
+    <div class="cursor cursor-ring"></div>
+
+    <main class="app-shell">
+      <section class="hero panel">
+        <div class="hero-copy">
+          <p class="eyebrow">Audio to Art | Cyber Ink Engine</p>
+          <h1>Apni voice ko cyber tattoo aur scannable image me convert karo.</h1>
+          <p class="lead">
+            Audio record ya upload karo, design prompt banao, cyber art generate karo, aur scan-triggered audio ke saath save karo.
+          </p>
+        </div>
+        <div class="hero-globe">
+          <div class="orb"></div>
+          <div class="orb-grid"></div>
+          <div class="orb-core"></div>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <article class="panel control-panel">
+          <div class="section-head">
+            <p class="eyebrow">Step 1</p>
+            <h2>Audio Input</h2>
+          </div>
+
+          <div class="control-group">
+            <label class="file-drop" for="audioUpload">
+              <input id="audioUpload" type="file" accept="audio/*">
+              <span>Upload Audio File</span>
+              <small>MP3, WAV, M4A, WebM</small>
+            </label>
+
+            <div class="record-box">
+              <div class="compact-actions">
+                <button id="recordButton" class="primary">Start Recording</button>
+                <button id="stopButton" class="ghost" disabled>Stop</button>
+              </div>
+              <p id="recordStatus" class="microcopy">Mic record ke saath live speech capture bhi try hoga.</p>
+              <a id="recordFixLink" class="ghost link-button disabled" href="#" hidden>Open Recorder-Safe URL</a>
+            </div>
+
+            <audio id="audioPreview" controls preload="metadata"></audio>
+          </div>
+
+          <div class="section-head mini">
+            <p class="eyebrow">Step 2</p>
+            <h2>Voice Brief</h2>
+          </div>
+
+          <div class="control-group">
+            <label for="titleInput">Project Title</label>
+            <input id="titleInput" type="text" maxlength="120" value="Cyber Echo Tattoo">
+
+            <label for="transcriptInput">Captured Transcript</label>
+            <textarea id="transcriptInput" rows="5" placeholder="Aap jo design bolenge, live transcript yahan aayega. Upload file use kar rahe ho to yahan edit bhi kar sakte ho."></textarea>
+
+            <label for="promptInput">Design Prompt</label>
+            <textarea id="promptInput" rows="7" placeholder="Example: dark cyber dragon with circuit veins, neon cyan highlights, glitch halo, tattoo stencil feeling"></textarea>
+
+            <div class="action-row">
+              <button id="promptifyButton" class="ghost">Build Prompt</button>
+              <button id="generateButton" class="primary">Generate Cyber Art</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel preview-panel">
+          <div class="section-head">
+            <p class="eyebrow">Step 3</p>
+            <h2>Cyber Preview</h2>
+          </div>
+
+          <div class="mode-switch">
+            <button class="mode active" data-mode="tattoo">Tattoo Mode</button>
+            <button class="mode" data-mode="poster">Poster Mode</button>
+          </div>
+
+          <div class="canvas-shell">
+            <canvas id="artCanvas" width="1024" height="1024"></canvas>
+          </div>
+
+          <div class="action-row">
+            <button id="downloadButton" class="ghost">Download PNG</button>
+            <button id="saveButton" class="primary">Save Scan-Ready Art</button>
+          </div>
+
+          <p id="designStatus" class="microcopy">Prompt generate karke art canvas ready kiya jayega.</p>
+        </article>
+
+        <article class="panel scan-panel">
+          <div class="section-head">
+            <p class="eyebrow">Step 4</p>
+            <h2>Scan Trigger</h2>
+          </div>
+
+          <div id="scanCard" class="scan-card empty">
+            <div class="signature-shell">
+              <div class="signature-bars">
+                <span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <div>
+              <p class="scan-title">No Scan Signature Yet</p>
+              <p id="scanHint" class="microcopy">
+                Save ke baad artwork ke andar cyber scan signature embed hogi. Scanner page se image ya camera capture karke audio trigger hoga.
+              </p>
+            </div>
+          </div>
+
+          <label for="scannerUrl">Scanner URL</label>
+          <input id="scannerUrl" type="text" readonly placeholder="Custom scanner page ka link yahan aayega">
+
+          <div class="action-row">
+            <button id="copyScannerButton" class="ghost">Copy Scanner Link</button>
+            <a id="openScannerLink" class="primary link-button disabled" href="#" target="_blank" rel="noreferrer">Open Scanner</a>
+            <a id="openPlayerLink" class="ghost link-button disabled" href="#" target="_blank" rel="noreferrer">Open Player</a>
+          </div>
+
+          <div class="network-box">
+            <p class="eyebrow">Network Note</p>
+            <p id="networkInfo" class="microcopy">
+              Local base URL detect ho raha hai...
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

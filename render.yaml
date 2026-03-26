@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: cyber-audio-tattoo-lab
+    runtime: node
+    plan: starter
+    buildCommand: ""
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: 3000
+      - key: DATA_DIR
+        value: /opt/render/project/src/data-disk
+      - key: PUBLIC_BASE_URL
+        sync: false
+    disks:
+      - name: cyber-data
+        mountPath: /opt/render/project/src/data-disk
+        sizeGB: 1

@@ -1,0 +1,14 @@
+{
+  "id": "deadbeef",
+  "createdAt": "2026-03-25T23:59:51.704Z",
+  "title": "SSL Fix",
+  "prompt": "cyber fox tattoo",
+  "transcript": "cyber fox tattoo",
+  "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQIW2P8z8DwHwAFgwJ/l5VfWQAAAABJRU5ErkJggg==",
+  "audioDataUrl": "data:audio/webm;base64,GkXfo0AgQoaBAULygQFC8oEAIhYSQEFnQWZmZmZm",
+  "audioName": "ssl.webm",
+  "audioType": "audio/webm",
+  "baseUrl": "http://192.168.56.1:3017",
+  "shareUrl": "http://192.168.56.1:3017/player/deadbeef",
+  "scanUrl": "http://192.168.56.1:3017/scanner"
+}

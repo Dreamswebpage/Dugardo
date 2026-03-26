@@ -1,0 +1,9 @@
+{
+  "name": "cyber-audio-tattoo-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cyber themed audio-to-tattoo experience with QR playback.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

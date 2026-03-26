@@ -1,0 +1,13 @@
+{
+  "id": "135bfa0e",
+  "createdAt": "2026-03-22T14:42:04.013Z",
+  "title": "Smoke Test",
+  "prompt": "cyber wolf tattoo",
+  "transcript": "cyber wolf tattoo",
+  "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQIW2P8z8DwHwAFgwJ/l5VfWQAAAABJRU5ErkJggg==",
+  "audioDataUrl": "data:audio/webm;base64,GkXfo0AgQoaBAULygQFC8oEAIhYSQEFnQWZmZmZm",
+  "audioName": "smoke.webm",
+  "audioType": "audio/webm",
+  "baseUrl": "http://127.0.0.1:3000",
+  "shareUrl": "http://127.0.0.1:3000/player/135bfa0e"
+}

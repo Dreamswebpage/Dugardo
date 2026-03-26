@@ -1,0 +1,14 @@
+{
+  "id": "bead2026",
+  "createdAt": "2026-03-25T23:48:06.884Z",
+  "title": "Test Run",
+  "prompt": "cyber tiger tattoo",
+  "transcript": "cyber tiger tattoo",
+  "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQIW2P8z8DwHwAFgwJ/l5VfWQAAAABJRU5ErkJggg==",
+  "audioDataUrl": "data:audio/webm;base64,GkXfo0AgQoaBAULygQFC8oEAIhYSQEFnQWZmZmZm",
+  "audioName": "test.webm",
+  "audioType": "audio/webm",
+  "baseUrl": "http://127.0.0.1:3014",
+  "shareUrl": "http://127.0.0.1:3014/player/bead2026",
+  "scanUrl": "http://127.0.0.1:3014/scanner"
+}
